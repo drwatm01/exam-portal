@@ -1,0 +1,344 @@
+.superadmin-page {
+  font-family: 'Arial Black', sans-serif;
+  background: radial-gradient(circle at top, #111 0%, #000 100%);
+  color: #fff;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+/* Dashboard layout with sidebar */
+.dashboard-layout {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.sidebar {
+  width: 220px;
+  background: linear-gradient(180deg,#0f0f10 0%, #151515 100%);
+  border-radius: 8px;
+  padding: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.6);
+  flex-shrink: 0;
+}
+
+.sidebar .brand {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #ffd700;
+  margin-bottom: 12px;
+}
+
+.sidebar .tab-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebar .tab-btn {
+  width: 100%;
+  text-align: left;
+  padding: 10px 12px;
+  border-radius: 6px;
+  background: transparent;
+}
+
+.sidebar .tab-btn.active {
+  background: linear-gradient(90deg,#1a1a1a,#0a0a0a);
+  box-shadow: 0 0 8px #ffd700 inset;
+  color: #fff;
+}
+
+/* stronger rule to ensure active tab text is always white */
+.sidebar .tab-bar .tab-btn.active,
+.tab-bar .tab-btn.active,
+.tab-btn.active {
+  color: #fff !important;
+  font-weight: 700;
+}
+
+/* ensure any inner text or icons within active tab are also white */
+.sidebar .tab-bar .tab-btn.active, .sidebar .tab-bar .tab-btn.active *,
+.tab-bar .tab-btn.active, .tab-bar .tab-btn.active *,
+.tab-btn.active, .tab-btn.active * {
+  color: #fff !important;
+}
+
+.content {
+  flex: 1 1 auto;
+}
+
+.tab-bar {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.tab-btn {
+  padding: 10px 16px;
+  background: #222;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.tab-btn.active {
+  background: #000;
+  box-shadow: 0 0 10px #ffd700;
+  color: #fff;
+}
+
+.tab-btn:hover {
+  box-shadow: 0 0 6px #ffd700;
+}
+
+.btn.logout {
+  margin-left: auto;
+  background: #900;
+  color: #fff;
+  box-shadow: 0 0 6px red;
+  padding: 10px 16px;
+  border-radius: 8px;
+}
+
+.tab-content h3 {
+  color: #ffd700;
+  text-shadow: 0 0 6px #ffcc00;
+  margin-bottom: 16px;
+}
+
+.form-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.form-row input, .form-row select {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #444;
+  background: #222;
+  color: #fff;
+  min-width: 120px;
+}
+
+.form-row button {
+  padding: 8px 16px;
+  background: #000;
+  color: #ffd700;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 0 6px #ffd700;
+}
+
+.form-row button:hover {
+  box-shadow: 0 0 12px #ffd700;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 16px;
+}
+
+table th, table td {
+  padding: 8px 12px;
+  border: 1px solid #444;
+  text-align: left;
+}
+
+table th {
+  background: #222;
+  color: #ffd700;
+}
+
+table tr:nth-child(even) {
+  background: #111;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul li {
+  background: #222;
+  padding: 8px 12px;
+  margin-bottom: 6px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+ul li button {
+  padding: 4px 8px;
+  background: #900;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Users Panel */
+.users-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-top: 10px;
+}
+
+.user-group h4 {
+  color: #ffd700;
+  text-shadow: 0 0 8px #ffcc00;
+  margin-bottom: 8px;
+  font-size: 1.2rem;
+}
+
+.user-group .empty {
+  color: #aaa;
+  font-style: italic;
+  padding: 8px 0;
+}
+
+.users-panel table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #111;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.users-panel table th,
+.users-panel table td {
+  padding: 10px 12px;
+  border: 1px solid #444;
+  color: #fff;
+  text-align: left;
+}
+
+.users-panel table th {
+  background: #222;
+  color: #ffd700;
+  text-shadow: 0 0 4px #ffcc00;
+}
+
+.users-panel table tr:nth-child(even) {
+  background: #1a1a1a;
+}
+
+.users-panel button {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.users-panel .edit-btn {
+  background: #222;
+  color: #ffd700;
+  margin-right: 6px;
+  box-shadow: 0 0 4px #ffd700;
+}
+
+.users-panel .edit-btn:hover {
+  box-shadow: 0 0 10px #ffd700;
+}
+
+.users-panel .delete-btn {
+  background: #900;
+  color: #fff;
+  box-shadow: 0 0 4px red;
+}
+
+.users-panel .delete-btn:hover {
+  box-shadow: 0 0 10px red;
+}
+
+/* Teacher dashboard tweaks */
+.teacher-dashboard .card {
+  padding: 16px;
+}
+.teacher-dashboard input, .teacher-dashboard select {
+  padding: 8px 10px;
+  margin-right: 8px;
+  border-radius: 6px;
+  border: 1px solid #444;
+  background: #111;
+  color: #fff;
+}
+.teacher-dashboard label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.teacher-dashboard .question-manager {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px dashed #333;
+}
+
+.teacher-dashboard .question-manager input {
+  width: 100%;
+  margin-right: 0;
+}
+
+.teacher-dashboard .compact-input {
+  width: 240px;
+}
+
+.teacher-dashboard .compact-select {
+  width: 140px;
+}
+
+.teacher-dashboard .option-input {
+  width: 320px;
+}
+
+.teacher-dashboard .diagram-thumb {
+  max-width: 240px;
+  max-height: 160px;
+  border: 1px solid #ddd;
+  display: block;
+}
+
+.teacher-dashboard .question-manager .btn.small{
+  margin-top:6px;
+}
+
+.teacher-dashboard .question-manager select,
+.teacher-dashboard select {
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: #111;
+  color: #fff;
+  border: 1px solid #444;
+  width: 220px;
+}
+
+.exam-header {
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.03);
+  margin-bottom: 8px;
+}
+
+.teacher-dashboard ul {
+  padding-left: 0;
+}
+.teacher-dashboard ul li {
+  display: block;
+  margin-bottom: 18px;
+  padding: 10px;
+  background: rgba(255,255,255,0.02);
+  border-radius: 6px;
+}
+.teacher-dashboard .exam-actions {
+  display: flex;
+  justify-content: flex-end;
+}
